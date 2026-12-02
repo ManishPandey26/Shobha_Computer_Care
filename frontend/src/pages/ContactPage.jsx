@@ -324,7 +324,7 @@ export default function ContactPage() {
     {
       icon: <Mail size={20} className="text-green-600" />,
       title: "Email Us",
-      details: ["info@infratechhub.com", "support@infratechhub.com"],
+      details: ["info@shobhacomputercare.com"],
     },
     {
       icon: <Clock size={20} className="text-green-600" />,
@@ -343,19 +343,19 @@ export default function ContactPage() {
     },
     {
       icon: <FaFacebookF size={20} />,
-      url: "https://facebook.com/infratechhub",
+      url: "https://facebook.com/Shobha Computer Care",
       label: "Facebook",
       color: "hover:bg-blue-600",
     },
     {
       icon: <FaInstagram size={20} />,
-      url: "https://instagram.com/infratechhub",
+      url: "https://instagram.com/Shobha Computer Care",
       label: "Instagram",
       color: "hover:bg-pink-600",
     },
     {
       icon: <FaTwitter size={20} />,
-      url: "https://twitter.com/infratechhub",
+      url: "https://twitter.com/Shobha Computer Care",
       label: "Twitter",
       color: "hover:bg-blue-400",
     },
@@ -685,7 +685,7 @@ export default function ContactPage() {
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="InfratechHub Location - Janakinagar, Tilottama-03"
+                title="Shobha Computer Care Location - Janakinagar, Tilottama-03"
                 className="absolute inset-0 w-full h-full"
               ></iframe>
               <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm rounded-lg p-3 shadow-lg">

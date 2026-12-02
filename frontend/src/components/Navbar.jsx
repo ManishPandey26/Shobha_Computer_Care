@@ -257,8 +257,8 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-4 flex items-center justify-between flex-wrap gap-2">
           <span className="font-semibold mx-auto md:mx-0">
-            🔥 InfratechHub - MEGA SALE! Huge Laptop Discounts | Cash Discount +
-            Free Accessories
+            🔥 Shobha Computer Care - MEGA SALE! Huge Laptop Discounts | Cash
+            Discount + Free Accessories
           </span>
           <span className="hidden md:inline-flex items-center gap-1">
             📍 Visit us at Janakinagar Chowk, Tilottama-03 | Call: 9869670867
@@ -274,11 +274,11 @@ export default function Navbar() {
             {/* LOGO */}
             <Link to="/" className="flex items-center gap-3 shrink-0">
               <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-green-600 to-green-500 flex items-center justify-center shadow-md">
-                <span className="text-white font-bold text-xl">ITH</span>
+                <span className="text-white font-bold text-xl">SCC</span>
               </div>
               <div>
                 <h1 className="text-2xl font-black text-gray-900 tracking-tight">
-                  Infratech<span className="text-green-600">Hub</span>
+                  Shobha Computer <span className="text-green-600">Care</span>
                 </h1>
                 <p className="text-xs text-gray-500 -mt-1">
                   IT Products & Services

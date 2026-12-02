@@ -129,7 +129,7 @@ async function seed() {
   try {
     // Connect to MongoDB
     const mongoURI =
-      process.env.MONGO_URI || "mongodb://localhost:27017/infratechhub";
+      process.env.MONGO_URI || "mongodb://localhost:27017/Shobha Computer Care";
     console.log(`Connecting to MongoDB: ${mongoURI}`);
 
     await mongoose.connect(mongoURI);

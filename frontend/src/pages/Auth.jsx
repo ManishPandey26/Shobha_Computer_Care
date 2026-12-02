@@ -283,7 +283,7 @@ export default function AuthPage() {
                   <span className="text-white font-bold text-lg">ITH</span>
                 </div>
                 <h1 className="text-xl font-black text-gray-900">
-                  Infratech<span className="text-green-600">Hub</span>
+                  Shobha Computer <span className="text-green-600">Care</span>
                 </h1>
               </div>
 

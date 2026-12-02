@@ -280,7 +280,7 @@ export default function ProductsPage() {
       {/* <div className="bg-gradient-to-r from-green-700 to-green-600 text-white text-xs md:text-sm py-2.5 px-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between flex-wrap gap-2">
           <span className="font-semibold mx-auto md:mx-0">
-            🔥 InfratechHub-Butwal MEGA DASHAIN SALE! Huge Laptop Discounts |
+            🔥 Shobha Computer Care-Butwal MEGA DASHAIN SALE! Huge Laptop Discounts |
             Cash Discount + Free Accessories
           </span>
           <span className="hidden md:inline-flex items-center gap-1">

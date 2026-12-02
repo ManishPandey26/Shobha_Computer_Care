@@ -118,7 +118,7 @@ export default function Admin() {
               {sidebarOpen && (
                 <div>
                   <h3 className="text-xl font-black text-amber-400">
-                    Infratech Hub
+                    Shobha Computer Care{" "}
                   </h3>
                   <p className="text-xs text-gray-400">Admin Panel</p>
                 </div>

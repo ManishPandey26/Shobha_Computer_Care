@@ -1,201 +1,3 @@
-// import React from "react";
-// import { Link } from "react-router-dom";
-// import {
-//   FaWhatsapp,
-//   FaFacebookF,
-//   FaInstagram,
-//   FaTwitter,
-//   FaHeart,
-// } from "react-icons/fa";
-// import { Mail, Phone, MapPin } from "lucide-react";
-
-// export default function Footer() {
-//   return (
-//     <footer className="bg-white border-t border-gray-200">
-//       {/* MAIN FOOTER */}
-//       <div className="max-w-7xl mx-auto px-4 py-8">
-//         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-//           {/* BRAND SECTION */}
-//           <div>
-//             <div className="flex items-center gap-2 mb-3">
-//               <div className="w-9 h-9 rounded-lg bg-gradient-to-r from-green-600 to-green-500 flex items-center justify-center shadow-md">
-//                 <span className="text-white font-bold text-xl">ITH</span>
-//               </div>
-//               <div>
-//                 <h2 className="text-xl font-black text-gray-900 tracking-tight">
-//                   Infratech<span className="text-green-600">Hub</span>
-//                 </h2>
-//                 <p className="text-[10px] text-gray-500 -mt-1">
-//                   IT Products & Services
-//                 </p>
-//               </div>
-//             </div>
-//             <p className="text-xs text-gray-600 mb-3 leading-relaxed">
-//               Your trusted store for laptops, components, gaming gear & IT
-//               solutions.
-//             </p>
-//             <div className="space-y-2 text-xs">
-//               <div className="flex items-center gap-2 text-gray-600">
-//                 <Phone size={13} className="text-green-600" />
-//                 <span>9800000000</span>
-//               </div>
-//               <div className="flex items-center gap-2 text-gray-600">
-//                 <MapPin size={13} className="text-green-600" />
-//                 <span>Janakinagar Chowk, Tilottama-03</span>
-//               </div>
-//               <a
-//                 href="https://wa.me/9800000000"
-//                 target="_blank"
-//                 rel="noreferrer"
-//                 className="flex items-center gap-2 text-green-600 hover:text-green-700 transition-colors font-medium"
-//               >
-//                 <FaWhatsapp size={13} /> WhatsApp Us
-//               </a>
-//             </div>
-//           </div>
-
-//           {/* QUICK LINKS */}
-//           <div>
-//             <h3 className="text-gray-900 font-bold text-sm mb-3 relative inline-block">
-//               Quick Links
-//               <span className="absolute -bottom-1 left-0 w-8 h-0.5 bg-green-600 rounded-full"></span>
-//             </h3>
-//             <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
-//               <Link
-//                 to="/"
-//                 className="text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 Home
-//               </Link>
-//               <Link
-//                 to="/components"
-//                 className="text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 Components
-//               </Link>
-//               <Link
-//                 to="/gaming"
-//                 className="text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 Gaming
-//               </Link>
-//               <Link
-//                 to="/service"
-//                 className="text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 Services
-//               </Link>
-//             </div>
-//           </div>
-
-//           {/* SERVICES */}
-//           <div>
-//             <h3 className="text-gray-900 font-bold text-sm mb-3 relative inline-block">
-//               Services
-//               <span className="absolute -bottom-1 left-0 w-8 h-0.5 bg-green-600 rounded-full"></span>
-//             </h3>
-//             <div className="space-y-2 text-xs">
-//               <Link
-//                 to="/laptops"
-//                 className="block text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 Laptops
-//               </Link>
-//               <Link
-//                 to="/accessories"
-//                 className="block text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 Accessories
-//               </Link>
-//               <Link
-//                 to="/apple"
-//                 className="block text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 Apple Devices
-//               </Link>
-//               <Link
-//                 to="/about"
-//                 className="block text-gray-600 hover:text-green-600 transition-colors"
-//               >
-//                 About Us
-//               </Link>
-//             </div>
-//           </div>
-
-//           {/* CONNECT & NEWSLETTER */}
-//           <div>
-//             <h3 className="text-gray-900 font-bold text-sm mb-3 relative inline-block">
-//               Connect With Us
-//               <span className="absolute -bottom-1 left-0 w-8 h-0.5 bg-green-600 rounded-full"></span>
-//             </h3>
-
-//             {/* Social Icons */}
-//             <div className="flex gap-2 mb-3">
-//               <a
-//                 href="#"
-//                 className="w-8 h-8 rounded-lg bg-gray-100 text-gray-600 flex items-center justify-center hover:bg-green-600 hover:text-white transition-all duration-300"
-//               >
-//                 <FaFacebookF size={14} />
-//               </a>
-//               <a
-//                 href="#"
-//                 className="w-8 h-8 rounded-lg bg-gray-100 text-gray-600 flex items-center justify-center hover:bg-green-600 hover:text-white transition-all duration-300"
-//               >
-//                 <FaInstagram size={14} />
-//               </a>
-//               <a
-//                 href="#"
-//                 className="w-8 h-8 rounded-lg bg-gray-100 text-gray-600 flex items-center justify-center hover:bg-green-600 hover:text-white transition-all duration-300"
-//               >
-//                 <FaTwitter size={14} />
-//               </a>
-//               <a
-//                 href="#"
-//                 className="w-8 h-8 rounded-lg bg-gray-100 text-gray-600 flex items-center justify-center hover:bg-green-600 hover:text-white transition-all duration-300"
-//               >
-//                 <FaWhatsapp size={14} />
-//               </a>
-//             </div>
-//           </div>
-//         </div>
-//       </div>
-
-//       {/* BOTTOM BAR - Green Theme */}
-//       <div className="border-t border-gray-200 bg-gray-50">
-//         <div className="max-w-7xl mx-auto px-4 py-3">
-//           <div className="flex flex-col md:flex-row justify-between items-center gap-2 text-[11px] text-gray-500">
-//             <div className="flex items-center gap-1">
-//               <span>© {new Date().getFullYear()} InfratechHub.</span>
-//               <span>All rights reserved.</span>
-//               <FaHeart size={10} className="text-green-600 ml-1" />
-//             </div>
-//             <div className="flex gap-5">
-//               <Link
-//                 to="/privacy"
-//                 className="hover:text-green-600 transition-colors"
-//               >
-//                 Privacy
-//               </Link>
-//               <Link
-//                 to="/terms"
-//                 className="hover:text-green-600 transition-colors"
-//               >
-//                 Terms
-//               </Link>
-//               <span className="flex items-center gap-1">
-//                 <span className="text-green-600">✓</span> Secure Payments
-//               </span>
-//               <span className="flex items-center gap-1">
-//                 <span className="text-green-600">✓</span> Fast Delivery
-//               </span>
-//             </div>
-//           </div>
-//         </div>
-//       </div>
-//     </footer>
-//   );
-// }
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -260,7 +62,7 @@ export default function Footer() {
               </div>
               <div>
                 <h2 className="text-xl font-black text-gray-900 tracking-tight">
-                  Infratech<span className="text-green-600">Hub</span>
+                  Shobha Computer <span className="text-green-600">Care</span>
                 </h2>
                 <p className="text-[10px] text-gray-500 -mt-1">
                   IT Products & Services
@@ -355,11 +157,11 @@ export default function Footer() {
             {/* Contact Email */}
             <div className="mt-3">
               <a
-                href="mailto:info@infratechhub.com"
+                href="mailto:info@shobhacomputercare.com"
                 className="flex items-center gap-2 text-xs text-gray-600 hover:text-green-600 transition-colors"
               >
                 <Mail size={13} className="text-green-600" />
-                <span>info@infratechhub.com</span>
+                <span>info@shobhacomputercare.com</span>
               </a>
             </div>
 
@@ -378,7 +180,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 py-3">
           <div className="flex flex-col md:flex-row justify-between items-center gap-2 text-[11px] text-gray-500">
             <div className="flex items-center gap-1">
-              <span>© {new Date().getFullYear()} InfratechHub.</span>
+              <span>© {new Date().getFullYear()} Shobha Computer Care.</span>
               <span>All rights reserved.</span>
               <FaHeart size={10} className="text-green-600 ml-1" />
             </div>

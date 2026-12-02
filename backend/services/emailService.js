@@ -94,7 +94,7 @@ function generateBookingEmail(booking, service, status, customMessage = "") {
     <body>
       <div class="container">
         <div class="header">
-          <h1>🔧 InfratechHub</h1>
+          <h1>🔧 Shobha Computer Care</h1>
           <p>IT Products & Services</p>
         </div>
         <div class="content">
@@ -122,7 +122,7 @@ function generateBookingEmail(booking, service, status, customMessage = "") {
           </div>
         </div>
         <div class="footer">
-          <p>© ${new Date().getFullYear()} InfratechHub. All rights reserved.</p>
+          <p>© ${new Date().getFullYear()} Shobha Computer Care. All rights reserved.</p>
           <p>Need help? <a href="mailto:${process.env.EMAIL_FROM}">Contact Support</a></p>
         </div>
       </div>
@@ -168,7 +168,8 @@ export async function sendBookingEmail(
 // ✅ Send contact form notification to admin
 export async function sendContactEmail(contactMessage) {
   try {
-    const adminEmail = process.env.EMAIL_FROM || "admin@infratechhub.com";
+    const adminEmail =
+      process.env.EMAIL_FROM || "admin@Shobha Computer Care.com";
 
     const html = `
       <!DOCTYPE html>
@@ -214,7 +215,7 @@ export async function sendContactEmail(contactMessage) {
             </div>
           </div>
           <div class="footer">
-            <p>© ${new Date().getFullYear()} InfratechHub. All rights reserved.</p>
+            <p>© ${new Date().getFullYear()} Shobha Computer Care. All rights reserved.</p>
           </div>
         </div>
       </body>
@@ -271,7 +272,7 @@ export async function sendContactReplyEmail(
         <div class="container">
           <div class="header">
             <h1>📬 We've Responded to Your Inquiry</h1>
-            <p style="color: #d1fae5;">InfratechHub Team</p>
+            <p style="color: #d1fae5;">Shobha Computer Care Team</p>
           </div>
           <div class="content">
             <p>Dear <strong>${contactMessage.name}</strong>,</p>
@@ -291,7 +292,7 @@ export async function sendContactReplyEmail(
             </div>
           </div>
           <div class="footer">
-            <p>© ${new Date().getFullYear()} InfratechHub. All rights reserved.</p>
+            <p>© ${new Date().getFullYear()} Shobha Computer Care. All rights reserved.</p>
             <p style="font-size: 12px;">Janakinagar Chowk, Tilottama-03, Nepal | 9864400400</p>
           </div>
         </div>
@@ -302,7 +303,7 @@ export async function sendContactReplyEmail(
     const mailOptions = {
       from: process.env.EMAIL_FROM || process.env.EMAIL_USER,
       to: contactMessage.email,
-      subject: `Re: ${contactMessage.subject || "Your inquiry"} - InfratechHub`,
+      subject: `Re: ${contactMessage.subject || "Your inquiry"} - Shobha Computer Care`,
       html,
     };
 
