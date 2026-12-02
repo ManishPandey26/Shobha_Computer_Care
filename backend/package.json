@@ -1,6 +1,7 @@
 {
-  "name": "backend",
+  "name": "shobha-backend",
   "version": "1.0.0",
+  "description": "Backend for Shobha Computer Care - auth API",
   "main": "server.js",
   "type": "module",
   "scripts": {
@@ -8,6 +9,23 @@
     "dev": "nodemon server.js"
   },
   "author": "Manish Pandey",
-  "license": "ISC",
-  "description": ""
+  "license": "MIT",
+  "dependencies": {
+    "@react-oauth/google": "^0.13.5",
+    "apriori": "^1.0.7",
+    "axios": "^1.18.1",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.34.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "google-auth-library": "^10.9.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.0.5",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^9.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
 }
