@@ -21,14 +21,28 @@ dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 5000;
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://shobha-computer-care.vercel.app",
+];
+const vercelPreviewOrigin =
+  /^https:\/\/shobha-computer-care(?:-[a-z0-9-]+)?\.vercel\.app$/i;
 
 // ✅ Proper CORS configuration
 app.use(
   cors({
-    origin: [
-      "http://localhost:5173",
-      "https://shobha-computer-care.vercel.app",
-    ],
+    origin(origin, callback) {
+      if (
+        !origin ||
+        allowedOrigins.includes(origin) ||
+        vercelPreviewOrigin.test(origin)
+      ) {
+        callback(null, true);
+        return;
+      }
+
+      callback(new Error("Not allowed by CORS"));
+    },
     credentials: true,
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
