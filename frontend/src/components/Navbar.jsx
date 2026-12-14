@@ -261,7 +261,8 @@ export default function Navbar() {
             Discount + Free Accessories
           </span>
           <span className="hidden md:inline-flex items-center gap-1">
-            📍 Visit us at Janakinagar Chowk, Tilottama-03 | Call: 9869670867
+            📍 Visit us at Vardhman Plaza, Rajouri Garden, New Delhi | Call:
+            9810895389
           </span>
         </div>
       </div>

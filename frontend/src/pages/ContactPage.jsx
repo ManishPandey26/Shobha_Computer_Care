@@ -314,12 +314,14 @@ export default function ContactPage() {
     {
       icon: <MapPin size={20} className="text-green-600" />,
       title: "Visit Us",
-      details: ["Janakinagar Chowk, Tilottama-03", "Nepal"],
+      details: [
+        "215, Vardhman Plaza, 1, D.D.A. Community Center J-Block, Rajouri Garden, New Delhi",
+      ],
     },
     {
       icon: <Phone size={20} className="text-green-600" />,
       title: "Call Us",
-      details: ["9869670867", "Support: 9864400400"],
+      details: ["9810895389"],
     },
     {
       icon: <Mail size={20} className="text-green-600" />,
@@ -329,7 +331,7 @@ export default function ContactPage() {
     {
       icon: <Clock size={20} className="text-green-600" />,
       title: "Store Hours",
-      details: ["Sun - Fri: 9:00 AM - 7:00 PM", "Saturday: Closed"],
+      details: ["Mon - Sat: 9:00 AM - 8:00 PM", "Sunday: Closed"],
     },
   ];
 
@@ -337,19 +339,19 @@ export default function ContactPage() {
   const socialLinks = [
     {
       icon: <FaWhatsapp size={20} />,
-      url: "https://wa.me/9869670867",
+      url: "https://wa.me/9810895389",
       label: "WhatsApp",
       color: "hover:bg-green-600",
     },
     {
       icon: <FaFacebookF size={20} />,
-      url: "https://facebook.com/Shobha Computer Care",
+      url: "https://www.facebook.com/shobhacomputercare",
       label: "Facebook",
       color: "hover:bg-blue-600",
     },
     {
       icon: <FaInstagram size={20} />,
-      url: "https://instagram.com/Shobha Computer Care",
+      url: "https://www.instagram.com/shobhacomputercare/",
       label: "Instagram",
       color: "hover:bg-pink-600",
     },
@@ -423,7 +425,7 @@ export default function ContactPage() {
                 Get instant help via WhatsApp
               </p>
               <a
-                href="https://wa.me/9869670867"
+                href="https://wa.me/9810895389"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 bg-white text-green-600 hover:bg-green-50 px-4 py-2 rounded-lg font-semibold transition-all"

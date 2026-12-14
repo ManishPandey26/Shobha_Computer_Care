@@ -39,12 +39,20 @@ export default function Footer() {
 
   // ✅ Social Media Links
   const socialLinks = [
-    { icon: <FaFacebookF size={14} />, url: "#", label: "Facebook" },
-    { icon: <FaInstagram size={14} />, url: "#", label: "Instagram" },
+    {
+      icon: <FaFacebookF size={14} />,
+      url: "https://www.facebook.com/shobhacomputercare",
+      label: "Facebook",
+    },
+    {
+      icon: <FaInstagram size={14} />,
+      url: "https://www.instagram.com/shobhacomputercare/",
+      label: "Instagram",
+    },
     { icon: <FaTwitter size={14} />, url: "#", label: "Twitter" },
     {
       icon: <FaWhatsapp size={14} />,
-      url: "https://wa.me/9864400400",
+      url: "https://wa.me/9810895389",
       label: "WhatsApp",
     },
   ];
@@ -76,14 +84,17 @@ export default function Footer() {
             <div className="space-y-2 text-xs">
               <div className="flex items-center gap-2 text-gray-600">
                 <Phone size={13} className="text-green-600" />
-                <span>9869670867</span>
+                <span>9810895389</span>
               </div>
               <div className="flex items-center gap-2 text-gray-600">
                 <MapPin size={13} className="text-green-600" />
-                <span>Janakinagar Chowk, Tilottama-03, Nepal</span>
+                <span>
+                  215, Vardhman Plaza, 1, D.D.A. Community Center J-Block,
+                  Rajouri Garden, New Delhi
+                </span>
               </div>
               <a
-                href="https://wa.me/9869670867"
+                href="https://wa.me/9810895389"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-2 text-green-600 hover:text-green-700 transition-colors font-medium"
